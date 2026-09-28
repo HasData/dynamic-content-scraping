@@ -1,0 +1,4085 @@
+[
+ {
+  "category": "practice",
+  "url": "https://quotes.toscrape.com/js/",
+  "domain": "quotes.toscrape.com",
+  "browser_status": 200,
+  "t_browser_s": 4.17,
+  "title": "Quotes to Scrape",
+  "rendered_chars": 1495,
+  "blocked_browser": false,
+  "t_http_s": 0.74,
+  "http_status": 200,
+  "html_bytes": 5808,
+  "raw_chars": 91,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 4045
+  },
+  "coverage": 0.023,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 16.43,
+  "js_dependent": true,
+  "result": "data in inline JSON"
+ },
+ {
+  "category": "practice",
+  "url": "https://quotes.toscrape.com/scroll",
+  "domain": "quotes.toscrape.com",
+  "browser_status": 200,
+  "t_browser_s": 4.52,
+  "title": "Quotes to Scrape",
+  "rendered_chars": 1488,
+  "blocked_browser": false,
+  "t_http_s": 0.67,
+  "http_status": 200,
+  "html_bytes": 2673,
+  "raw_chars": 95,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.015,
+  "json_xhr_count": 1,
+  "json_xhr_bytes": 2860,
+  "json_xhr": [
+   {
+    "host": "quotes.toscrape.com",
+    "path": "/api/quotes",
+    "bytes": 2860,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "endpoint": {
+   "url": "https://quotes.toscrape.com/api/quotes?page=1",
+   "bytes": 2860,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://quotes.toscrape.com/scroll",
+    "x-requested-with": "XMLHttpRequest",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.79,
+   "replay_json": true
+  },
+  "text_ratio": 15.66,
+  "js_dependent": true,
+  "result": "open JSON endpoint"
+ },
+ {
+  "category": "practice",
+  "url": "https://quotes.toscrape.com/js-delayed/",
+  "domain": "quotes.toscrape.com",
+  "browser_status": 200,
+  "t_browser_s": 4.53,
+  "title": "Quotes to Scrape",
+  "rendered_chars": 74,
+  "blocked_browser": false,
+  "t_http_s": 0.75,
+  "http_status": 200,
+  "html_bytes": 6014,
+  "raw_chars": 91,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 4045
+  },
+  "coverage": 1.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.81,
+  "js_dependent": true,
+  "result": "data in inline JSON"
+ },
+ {
+  "category": "practice",
+  "url": "https://www.scrapethissite.com/pages/ajax-javascript/",
+  "domain": "www.scrapethissite.com",
+  "browser_status": 200,
+  "t_browser_s": 4.47,
+  "title": "Oscar Winning Films: AJAX and Javascript | Scrape This Site | A public sandbox for learning web scraping",
+  "rendered_chars": 631,
+  "blocked_browser": false,
+  "t_http_s": 0.73,
+  "http_status": 200,
+  "html_bytes": 13210,
+  "raw_chars": 773,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.962,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.82,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "practice",
+  "url": "https://www.scrapethissite.com/pages/forms/",
+  "domain": "www.scrapethissite.com",
+  "browser_status": 200,
+  "t_browser_s": 4.44,
+  "title": "Hockey Teams: Forms, Searching and Pagination | Scrape This Site | A public sandbox for learning web scraping",
+  "rendered_chars": 1866,
+  "blocked_browser": false,
+  "t_http_s": 0.84,
+  "http_status": 200,
+  "html_bytes": 50439,
+  "raw_chars": 1975,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 1.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.94,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "practice",
+  "url": "https://books.toscrape.com/",
+  "domain": "books.toscrape.com",
+  "browser_status": 200,
+  "t_browser_s": 3.64,
+  "title": "All products | Books to Scrape - Sandbox",
+  "rendered_chars": 1809,
+  "blocked_browser": false,
+  "t_http_s": 0.99,
+  "http_status": 200,
+  "html_bytes": 51294,
+  "raw_chars": 1871,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 1.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.97,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "practice",
+  "url": "https://quotes.toscrape.com/",
+  "domain": "quotes.toscrape.com",
+  "browser_status": 200,
+  "t_browser_s": 4.07,
+  "title": "Quotes to Scrape",
+  "rendered_chars": 1664,
+  "blocked_browser": false,
+  "t_http_s": 0.75,
+  "http_status": 200,
+  "html_bytes": 11064,
+  "raw_chars": 1681,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 1.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.99,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "docs",
+  "url": "https://react.dev/learn",
+  "domain": "react.dev",
+  "browser_status": 200,
+  "t_browser_s": 7.83,
+  "title": "Quick Start \u2013 React",
+  "rendered_chars": 12387,
+  "blocked_browser": false,
+  "t_http_s": 0.89,
+  "http_status": 200,
+  "html_bytes": 265160,
+  "raw_chars": 14301,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 31559,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.977,
+  "json_xhr_count": 16,
+  "json_xhr_bytes": 445441,
+  "json_xhr": [
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/index.json",
+    "bytes": 135,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn.json",
+    "bytes": 30506,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/versions.json",
+    "bytes": 63219,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/reference/react.json",
+    "bytes": 7021,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/community/translations.json",
+    "bytes": 4972,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/community.json",
+    "bytes": 4315,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/blog.json",
+    "bytes": 13061,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/thinking-in-react.json",
+    "bytes": 36255,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/installation.json",
+    "bytes": 4684,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/setup.json",
+    "bytes": 2435,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/tutorial-tic-tac-toe.json",
+    "bytes": 141621,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/describing-the-ui.json",
+    "bytes": 25323,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/react-compiler.json",
+    "bytes": 3798,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/managing-state.json",
+    "bytes": 35744,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/adding-interactivity.json",
+    "bytes": 34305,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "react.dev",
+    "path": "/_next/data/tbi0fbRRSQKWemxIHl-88/learn/escape-hatches.json",
+    "bytes": 38047,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 16,
+  "endpoint": {
+   "url": "https://react.dev/_next/data/tbi0fbRRSQKWemxIHl-88/learn/tutorial-tic-tac-toe.json?markdownPath=learn&markdownPath=tutorial-tic-tac-toe",
+   "bytes": 141621,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "x-nextjs-data": "1",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://react.dev/learn",
+    "purpose": "prefetch",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.69,
+   "replay_json": true
+  },
+  "text_ratio": 0.87,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "docs",
+  "url": "https://vuejs.org/guide/introduction.html",
+  "domain": "vuejs.org",
+  "browser_status": 200,
+  "t_browser_s": 5.99,
+  "title": "Introduction | Vue.js",
+  "rendered_chars": 10219,
+  "blocked_browser": false,
+  "t_http_s": 0.91,
+  "http_status": 200,
+  "html_bytes": 114346,
+  "raw_chars": 11081,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.948,
+  "json_xhr_count": 3,
+  "json_xhr_bytes": 8610,
+  "json_xhr": [
+   {
+    "host": "media.bitterbrains.com",
+    "path": "/banners",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "automation.vuejs.org",
+    "path": "/data.json",
+    "bytes": 6390,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "srv.carbonads.net",
+    "path": "/ads/CEBDT27Y.json",
+    "bytes": 2218,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "endpoint": {
+   "url": "https://automation.vuejs.org/data.json",
+   "bytes": 6390,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://vuejs.org/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.67,
+   "replay_json": true
+  },
+  "text_ratio": 0.92,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "docs",
+  "url": "https://angular.dev/overview",
+  "domain": "angular.dev",
+  "browser_status": 200,
+  "t_browser_s": 3.89,
+  "title": "What is Angular? \u2022 Angular",
+  "rendered_chars": 8319,
+  "blocked_browser": false,
+  "t_http_s": 0.43,
+  "http_status": 200,
+  "html_bytes": 293663,
+  "raw_chars": 8134,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 1,
+   "json_script_bytes": 97931,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.954,
+  "json_xhr_count": 1,
+  "json_xhr_bytes": 1533,
+  "json_xhr": [
+   {
+    "host": "angular.dev",
+    "path": "/assets/others/versions.json",
+    "bytes": 1533,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "text_ratio": 1.02,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "docs",
+  "url": "https://nextjs.org/docs",
+  "domain": "nextjs.org",
+  "browser_status": 200,
+  "t_browser_s": 7.25,
+  "title": "Next.js Docs | Next.js",
+  "rendered_chars": 7720,
+  "blocked_browser": false,
+  "t_http_s": 1.01,
+  "http_status": 200,
+  "html_bytes": 433205,
+  "raw_chars": 7888,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 63,
+   "ld_json_count": 1,
+   "ld_json_bytes": 302,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.963,
+  "json_xhr_count": 2,
+  "json_xhr_bytes": 43,
+  "json_xhr": [
+   {
+    "host": "nextjs.org",
+    "path": "/api/get-session",
+    "bytes": 24,
+    "status": 401,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "nextjs.org",
+    "path": "/api/show-consent-banner",
+    "bytes": 19,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 2,
+  "text_ratio": 0.98,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "docs",
+  "url": "https://svelte.dev/docs/svelte/overview",
+  "domain": "svelte.dev",
+  "browser_status": 200,
+  "t_browser_s": 4.69,
+  "title": "Overview \u2022 Svelte Docs",
+  "rendered_chars": 2443,
+  "blocked_browser": false,
+  "t_http_s": 0.73,
+  "http_status": 200,
+  "html_bytes": 84630,
+  "raw_chars": 2592,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.911,
+  "json_xhr_count": 1,
+  "json_xhr_bytes": 1402899,
+  "json_xhr": [
+   {
+    "host": "svelte.dev",
+    "path": "/content.json",
+    "bytes": 1402899,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "endpoint": {
+   "url": "https://svelte.dev/content.json",
+   "bytes": 1402899,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "referer": "https://svelte.dev/assets/search-worker-Clb3EbHZ.js"
+   },
+   "replay_status": 200,
+   "replay_s": 1.45,
+   "replay_json": true
+  },
+  "text_ratio": 0.94,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "docs",
+  "url": "https://docs.astro.build/en/getting-started/",
+  "domain": "docs.astro.build",
+  "browser_status": 200,
+  "t_browser_s": 3.2,
+  "title": "Getting started | Docs",
+  "rendered_chars": 2202,
+  "blocked_browser": false,
+  "t_http_s": 0.52,
+  "http_status": 200,
+  "html_bytes": 152810,
+  "raw_chars": 5520,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.933,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.4,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "docs",
+  "url": "https://tailwindcss.com/docs/installation/using-vite",
+  "domain": "tailwindcss.com",
+  "browser_status": 200,
+  "t_browser_s": 10.69,
+  "title": "Installing Tailwind CSS with Vite - Tailwind CSS",
+  "rendered_chars": 5293,
+  "blocked_browser": false,
+  "t_http_s": 0.45,
+  "http_status": 200,
+  "html_bytes": 365465,
+  "raw_chars": 5608,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 70,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.992,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.94,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "docs",
+  "url": "https://vite.dev/guide/",
+  "domain": "vite.dev",
+  "browser_status": 200,
+  "t_browser_s": 6.38,
+  "title": "Getting Started | Vite",
+  "rendered_chars": 8193,
+  "blocked_browser": false,
+  "t_http_s": 0.7,
+  "http_status": 200,
+  "html_bytes": 90314,
+  "raw_chars": 9796,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.943,
+  "json_xhr_count": 4,
+  "json_xhr_bytes": 10255,
+  "json_xhr": [
+   {
+    "host": "api.iconify.design",
+    "path": "/lucide.json",
+    "bytes": 657,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.iconify.design",
+    "path": "/simple-icons.json",
+    "bytes": 3849,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "sponsors.vite.dev",
+    "path": "/sponsors.json",
+    "bytes": 3493,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "srv.carbonads.net",
+    "path": "/ads/CEBIEK3N.json",
+    "bytes": 2256,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "endpoint": {
+   "url": "https://sponsors.vite.dev/sponsors.json",
+   "bytes": 3493,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://vite.dev/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.66,
+   "replay_json": true
+  },
+  "text_ratio": 0.84,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "docs",
+  "url": "https://docs.python.org/3/library/asyncio.html",
+  "domain": "docs.python.org",
+  "browser_status": 200,
+  "t_browser_s": 3.12,
+  "title": "asyncio \u2014 Asynchronous I/O \u2014 Python 3.14.7 documentation",
+  "rendered_chars": 4387,
+  "blocked_browser": false,
+  "t_http_s": 0.44,
+  "http_status": 200,
+  "html_bytes": 25375,
+  "raw_chars": 3921,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.77,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 1.12,
+  "js_dependent": true,
+  "result": "server-rendered HTML",
+  "auto_result": "browser needed",
+  "note": "coverage 0.77, the missing text is the JS-populated version and language switchers"
+ },
+ {
+  "category": "docs",
+  "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+  "domain": "developer.mozilla.org",
+  "browser_status": 200,
+  "t_browser_s": 4.1,
+  "title": "Fetch API - Web APIs | MDN",
+  "rendered_chars": 3670,
+  "blocked_browser": false,
+  "t_http_s": 0.49,
+  "http_status": 200,
+  "html_bytes": 153271,
+  "raw_chars": 5387,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.979,
+  "json_xhr_count": 4,
+  "json_xhr_bytes": 42156,
+  "json_xhr": [
+   {
+    "host": "developer.mozilla.org",
+    "path": "/api/v1/whoami",
+    "bytes": 180,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "developer.mozilla.org",
+    "path": "/pong/get",
+    "bytes": 2989,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "bcd.developer.mozilla.org",
+    "path": "/bcd/api/v0/current/api.fetch.json",
+    "bytes": 29414,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "bcd.developer.mozilla.org",
+    "path": "/bcd/api/v0/current/api.Window.fetchLater.json",
+    "bytes": 9573,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 4,
+  "endpoint": {
+   "url": "https://bcd.developer.mozilla.org/bcd/api/v0/current/api.fetch.json",
+   "bytes": 29414,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://developer.mozilla.org/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.31,
+   "replay_json": true
+  },
+  "text_ratio": 0.68,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "catalog",
+  "url": "https://demo.vercel.store/",
+  "domain": "demo.vercel.store",
+  "browser_status": 200,
+  "t_browser_s": 6.56,
+  "title": "Acme Store",
+  "rendered_chars": 693,
+  "blocked_browser": false,
+  "t_http_s": 0.81,
+  "http_status": 200,
+  "html_bytes": 197097,
+  "raw_chars": 586,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 23,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.262,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 1.18,
+  "js_dependent": true,
+  "result": "data in inline JSON",
+  "auto_result": "data in inline JSON",
+  "note": "app-router flight chunks carry the products, coverage 0.26"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.allbirds.com/collections/mens",
+  "domain": "www.allbirds.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 15.11,
+  "title": "Allbirds: Sustainable Men\u2019s Shoes, Wear-All-Day Comfort",
+  "rendered_chars": 3164,
+  "blocked_browser": false,
+  "t_http_s": 1.2,
+  "http_status": 200,
+  "html_bytes": 1516293,
+  "raw_chars": 95547,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 1,
+   "ld_json_bytes": 3444,
+   "json_script_count": 3,
+   "json_script_bytes": 708,
+   "state_var": null,
+   "js_literal_bytes": 175357
+  },
+  "coverage": 0.645,
+  "json_xhr_count": 12,
+  "json_xhr_bytes": 11896,
+  "json_xhr": [
+   {
+    "host": "otlp-http-production.shopifysvc.com",
+    "path": "/v1/metrics",
+    "bytes": 21,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "shopify-cdn.getredo.com",
+    "path": "/widgets/autocheck/",
+    "bytes": 9973,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "shop.app",
+    "path": "/pay/session",
+    "bytes": 18,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "otlp-http-production.shopifysvc.com",
+    "path": "/v1/metrics",
+    "bytes": 21,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "www.allbirds.com",
+    "path": "/cart.json",
+    "bytes": 303,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "shopify-cdn.getredo.com",
+    "path": "/widgets/fees/",
+    "bytes": 637,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "allbirds.attn.tv",
+    "path": "/d",
+    "bytes": 5,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "weareallbirds.myshopify.com",
+    "path": "/api/2026-07/graphql.json",
+    "bytes": 71,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "weareallbirds.myshopify.com",
+    "path": "/api/2026-07/graphql.json",
+    "bytes": 332,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "weareallbirds.myshopify.com",
+    "path": "/api/2026-07/graphql.json",
+    "bytes": 332,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "shopify-server.getredo.com",
+    "path": "/rpc/getSpotlight",
+    "bytes": 162,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "otlp-http-production.shopifysvc.com",
+    "path": "/v1/metrics",
+    "bytes": 21,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 5,
+  "text_ratio": 0.03,
+  "js_dependent": true,
+  "result": "data in inline JSON",
+  "auto_result": "data in inline JSON",
+  "note": "175 KB JSON literal with the product list in a plain script tag, the grid is rendered client-side"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.gymshark.com/collections/all-products",
+  "domain": "www.gymshark.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 13.93,
+  "title": "All Products | Gym & Fitness Apparel | Gymshark",
+  "rendered_chars": 6275,
+  "blocked_browser": false,
+  "t_http_s": 1.28,
+  "http_status": 200,
+  "html_bytes": 1811757,
+  "raw_chars": 10413,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 935628,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.851,
+  "json_xhr_count": 36,
+  "json_xhr_bytes": 409075,
+  "json_xhr": [
+   {
+    "host": "2deaes0cuo-dsn.algolia.net",
+    "path": "/1/indexes/*/recommendations",
+    "bytes": 106603,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "www.gymshark.com",
+    "path": "/api/i18n/user-location",
+    "bytes": 50,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/e4e54475-803e-4469-b504-3fdb12b6431d/e4e54475-803e-4469-b504-3fdb12b643",
+    "bytes": 10233,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "identity.mparticle.com",
+    "path": "/v1/identify",
+    "bytes": 176,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "jssdks.mparticle.com",
+    "path": "/v3/JS/eu1-ebd2cad076757c498ce604d818b0d8ae/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "jssdks.mparticle.com",
+    "path": "/v3/JS/eu1-ebd2cad076757c498ce604d818b0d8ae/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "jssdks.mparticle.com",
+    "path": "/v3/JS/eu1-ebd2cad076757c498ce604d818b0d8ae/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/e4e54475-803e-4469-b504-3fdb12b6431d/019cd2bb-db71-7b0a-9b3f-d8dacf63e7",
+    "bytes": 274689,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "nativesdks.mparticle.com",
+    "path": "/v1/eu1-ebd2cad076757c498ce604d818b0d8ae/audience",
+    "bytes": 100,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/6.33.0/assets/otFlat.json",
+    "bytes": 12867,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "10ef4229c7d0.edge.sdk.awswaf.com",
+    "path": "/10ef4229c7d0/f2cb19c6a7d6/mp_verify",
+    "bytes": 372,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "10ef4229c7d0.edge.sdk.awswaf.com",
+    "path": "/10ef4229c7d0/f2cb19c6a7d6/telemetry",
+    "bytes": 940,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "c.amazon-adsystem.com",
+    "path": "/aat/allowlist/allowlist.json",
+    "bytes": 134,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "pixel-config.reddit.com",
+    "path": "/pixels/t2_av89e34j/config",
+    "bytes": 20,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "ct.pinterest.com",
+    "path": "/user/",
+    "bytes": 399,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "ct.pinterest.com",
+    "path": "/user/",
+    "bytes": 399,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "10ef4229c7d0.edge.sdk.awswaf.com",
+    "path": "/10ef4229c7d0/f2cb19c6a7d6/telemetry",
+    "bytes": 1028,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "ara.paa-reporting-advertising.amazon",
+    "path": "/aat",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "browser-intake-datadoghq.eu",
+    "path": "/api/v2/rum",
+    "bytes": 53,
+    "status": 202,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "insight.adsrvr.org",
+    "path": "/track/realtimeconversion",
+    "bytes": 36,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "text_ratio": 0.6,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "catalog",
+  "url": "https://store.steampowered.com/search/?term=strategy",
+  "domain": "store.steampowered.com",
+  "browser_status": 200,
+  "t_browser_s": 6.72,
+  "title": "Steam Search",
+  "rendered_chars": 3756,
+  "blocked_browser": false,
+  "t_http_s": 0.94,
+  "http_status": 200,
+  "html_bytes": 698204,
+  "raw_chars": 10986,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.75,
+  "json_xhr_count": 1,
+  "json_xhr_bytes": 30,
+  "json_xhr": [
+   {
+    "host": "store.steampowered.com",
+    "path": "/dynamicstore/saledata/",
+    "bytes": 30,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "text_ratio": 0.34,
+  "js_dependent": true,
+  "result": "server-rendered HTML",
+  "auto_result": "browser needed",
+  "note": "coverage 0.75, the missing text is the JS-populated facet counts in the sidebar, the result list is in the HTML"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.ikea.com/us/en/cat/sofas-fu003/",
+  "domain": "www.ikea.com",
+  "browser_status": 403,
+  "t_browser_s": 2.6,
+  "title": "Attention Required! | Cloudflare",
+  "rendered_chars": 685,
+  "blocked_browser": true,
+  "t_http_s": 0.44,
+  "http_status": 403,
+  "html_bytes": 4548,
+  "raw_chars": 756,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.912,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www2.hm.com/en_us/men/products/view-all.html",
+  "domain": "www2.hm.com",
+  "browser_status": 403,
+  "t_browser_s": 2.44,
+  "title": "Access Denied",
+  "rendered_chars": 223,
+  "blocked_browser": true,
+  "t_http_s": 0.55,
+  "http_status": 403,
+  "html_bytes": 421,
+  "raw_chars": 237,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.75,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.target.com/s?searchTerm=headphones",
+  "domain": "www.target.com",
+  "result": "skipped (robots.txt)"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.newegg.com/p/pl?d=ssd",
+  "domain": "www.newegg.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 12.22,
+  "title": "Just a moment...",
+  "rendered_chars": 586,
+  "blocked_browser": true,
+  "t_http_s": 0.7,
+  "http_status": 403,
+  "html_bytes": 680868,
+  "raw_chars": 599,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.94,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "catalog",
+  "url": "https://www.etsy.com/search?q=lamp",
+  "domain": "www.etsy.com",
+  "result": "skipped (robots.txt)"
+ },
+ {
+  "category": "news",
+  "url": "https://news.ycombinator.com/",
+  "domain": "news.ycombinator.com",
+  "browser_status": 200,
+  "t_browser_s": 3.83,
+  "title": "Hacker News",
+  "rendered_chars": 3699,
+  "blocked_browser": false,
+  "t_http_s": 1.1,
+  "http_status": 200,
+  "html_bytes": 34440,
+  "raw_chars": 3770,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.997,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.98,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "news",
+  "url": "https://www.bbc.com/news",
+  "domain": "www.bbc.com",
+  "browser_status": 200,
+  "t_browser_s": 6.17,
+  "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+  "rendered_chars": 7902,
+  "blocked_browser": false,
+  "t_http_s": 0.76,
+  "http_status": 200,
+  "html_bytes": 380003,
+  "raw_chars": 9232,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 92744,
+   "next_flight_chunks": 0,
+   "ld_json_count": 1,
+   "ld_json_bytes": 880,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 2143
+  },
+  "coverage": 0.955,
+  "json_xhr_count": 5,
+  "json_xhr_bytes": 24490,
+  "json_xhr": [
+   {
+    "host": "www.bbc.co.uk",
+    "path": "/userinfo",
+    "bytes": 84,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cdn.optimizely.com",
+    "path": "/datafiles/Y67aV8AjKqtntTQvKqk1A.json",
+    "bytes": 6203,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "c2-eu.piano.io",
+    "path": "/xbuilder/experience/execute",
+    "bytes": 9297,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "mybbc-analytics.files.bbci.co.uk",
+    "path": "/analytics-remote-config/producers.json",
+    "bytes": 2891,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "mybbc-analytics.files.bbci.co.uk",
+    "path": "/analytics-remote-config/masterbrands.json",
+    "bytes": 6015,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 3,
+  "endpoint": {
+   "url": "https://mybbc-analytics.files.bbci.co.uk/analytics-remote-config/masterbrands.json",
+   "bytes": 6015,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.bbc.com/news",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.55,
+   "replay_json": true
+  },
+  "text_ratio": 0.86,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "news",
+  "url": "https://www.theverge.com/",
+  "domain": "www.theverge.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 13.4,
+  "title": "The Verge",
+  "rendered_chars": 23403,
+  "blocked_browser": false,
+  "t_http_s": 0.66,
+  "http_status": 200,
+  "html_bytes": 926000,
+  "raw_chars": 19849,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 278082,
+   "next_flight_chunks": 0,
+   "ld_json_count": 2,
+   "ld_json_bytes": 3119,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.674,
+  "json_xhr_count": 26,
+  "json_xhr_bytes": 1452951,
+  "json_xhr": [
+   {
+    "host": "www.theverge.com",
+    "path": "/api/kicker/today",
+    "bytes": 653,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.theverge.com",
+    "path": "/api/coral-counts",
+    "bytes": 1597,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/3a41add1-8129-4584-aafc-e0da9979d233/3a41add1-8129-4584-aafc-e0da9979d2",
+    "bytes": 6606,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "pub.doubleverify.com",
+    "path": "/dvtag/signals/bsc/pub.json",
+    "bytes": 1301,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "pub.doubleverify.com",
+    "path": "/dvtag/signals/ids/pub.json",
+    "bytes": 65,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "concertads-configs.vox-cdn.com",
+    "path": "/duet/verge/config.json",
+    "bytes": 139254,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.concert.io",
+    "path": "/lookup/aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tLw==.json",
+    "bytes": 5075,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "www.theverge.com",
+    "path": "/api/graphql",
+    "bytes": 12012,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.theverge.com",
+    "path": "/api/graphql",
+    "bytes": 155428,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.theverge.com",
+    "path": "/api/coral-counts",
+    "bytes": 36,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "pub.doubleverify.com",
+    "path": "/dvtag/signals/vlp/pub.json",
+    "bytes": 905,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.concert.io",
+    "path": "/fins/segment",
+    "bytes": 23,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "web-banner.ads.aps.amazon-adsystem.com",
+    "path": "/e/dtb/bid",
+    "bytes": 260,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "pub.doubleverify.com",
+    "path": "/dvtag/signals/vlp/pub.json",
+    "bytes": 67,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.api.btloader.com",
+    "path": "/device",
+    "bytes": 102,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "www.theverge.com",
+    "path": "/api/coral-counts",
+    "bytes": 346,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "web-banner.ads.aps.amazon-adsystem.com",
+    "path": "/e/dtb/bid",
+    "bytes": 260,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/vendorlist/googleData.json",
+    "bytes": 80347,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/3a41add1-8129-4584-aafc-e0da9979d233/019cfd63-a550-76f1-a74c-8f86237534",
+    "bytes": 239502,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/vendorlist/iab2V2Data.json",
+    "bytes": 705052,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "worldrealize.com",
+    "path": "/k1plsj/xego24_6xhps83lms5hi",
+    "bytes": 303,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/202602.1.0/assets/otFlat.json",
+    "bytes": 15298,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/202602.1.0/assets/v2/otPcPanel.json",
+    "bytes": 70700,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "worldrealize.com",
+    "path": "/k1plsj/xego24_6xhps83lms5hi",
+    "bytes": 16,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "ep1.adtrafficquality.google",
+    "path": "/getconfig/sodar",
+    "bytes": 17706,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.btloader.com",
+    "path": "/country",
+    "bytes": 37,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 6,
+  "endpoint": {
+   "url": "https://www.theverge.com/api/graphql?id=4f1ff4e6993ed0a9d2ec87a64f40e4ae&variables=%7B%7D",
+   "bytes": 155428,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "vm-community-id": "372",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.theverge.com/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "application/json",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.42,
+   "replay_json": true
+  },
+  "text_ratio": 1.18,
+  "js_dependent": true,
+  "result": "server-rendered HTML (+ inline JSON)",
+  "auto_result": "data in inline JSON",
+  "note": "coverage 0.67, the missing text is timestamps formatted in the browser's time zone, __NEXT_DATA__ 271 KB carries the feed"
+ },
+ {
+  "category": "news",
+  "url": "https://techcrunch.com/",
+  "domain": "techcrunch.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 13.58,
+  "title": "TechCrunch | Startup and Technology News",
+  "rendered_chars": 12402,
+  "blocked_browser": false,
+  "t_http_s": 1.06,
+  "http_status": 200,
+  "html_bytes": 451537,
+  "raw_chars": 12049,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 1,
+   "ld_json_bytes": 1913,
+   "json_script_count": 3,
+   "json_script_bytes": 4070,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.805,
+  "json_xhr_count": 23,
+  "json_xhr_bytes": 10583,
+  "json_xhr": [
+   {
+    "host": "match.adsrvr.org",
+    "path": "/track/rid",
+    "bytes": 63,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/v2.0/geoip",
+    "bytes": 246,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/v2.0/watson",
+    "bytes": 3803,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/ctx/v1/state",
+    "bytes": 104,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "f5b3be27-f789-4ef1-8867-37c67da5b361.prmutv.co",
+    "path": "/v2.0/pxid",
+    "bytes": 46,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/adv/v4/segment",
+    "bytes": 77,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "rp.liadm.com",
+    "path": "/j",
+    "bytes": 13,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/v2.0/identify",
+    "bytes": 50,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "goddesslamps.com",
+    "path": "/qn4vq4/hya5ljomalt5p7exuf",
+    "bytes": 303,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "forms-na2.hscollectedforms.net",
+    "path": "/collected-forms/v1/config/json",
+    "bytes": 135,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.permutive.com",
+    "path": "/v2.0/batch/events",
+    "bytes": 101,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "goddesslamps.com",
+    "path": "/qn4vq4/hya5ljomalt5p7exuf",
+    "bytes": 16,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "htlb.casalemedia.com",
+    "path": "/openrtb/pbjs",
+    "bytes": 131,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "htlb.casalemedia.com",
+    "path": "/openrtb/pbjs",
+    "bytes": 131,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "ads.servenobid.com",
+    "path": "/adreq",
+    "bytes": 1549,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "ads.servenobid.com",
+    "path": "/adreq",
+    "bytes": 1549,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "direct.adsrvr.org",
+    "path": "/bid/bidder/directxh9wiet7",
+    "bytes": 0,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "direct.adsrvr.org",
+    "path": "/bid/bidder/directxh9wiet7",
+    "bytes": 0,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "carbon-nv.servenobids.com",
+    "path": "/event/auctionEnd",
+    "bytes": 72,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "carbon-nv.servenobids.com",
+    "path": "/event/auctionEnd",
+    "bytes": 72,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "api.sail-personalize.com",
+    "path": "/v1/personalize/simple",
+    "bytes": 288,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "sonic.impactify.media",
+    "path": "/getuids",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "sonic.impactify.media",
+    "path": "/cookie_sync",
+    "bytes": 1832,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 0,
+  "text_ratio": 1.03,
+  "js_dependent": true,
+  "result": "server-rendered HTML (+ inline JSON)",
+  "auto_result": "browser needed",
+  "note": "coverage 0.81, the missing text is relative timestamps ('33 min') and read times added by JS"
+ },
+ {
+  "category": "news",
+  "url": "https://www.theguardian.com/international",
+  "domain": "www.theguardian.com",
+  "browser_status": 200,
+  "t_browser_s": 10.35,
+  "title": "Latest news, sport and opinion from the Guardian",
+  "rendered_chars": 17750,
+  "blocked_browser": false,
+  "t_http_s": 1.06,
+  "http_status": 200,
+  "html_bytes": 1349982,
+  "raw_chars": 19168,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 1,
+   "json_script_bytes": 132,
+   "state_var": null,
+   "js_literal_bytes": 8960
+  },
+  "coverage": 0.933,
+  "json_xhr_count": 5,
+  "json_xhr_bytes": 116394,
+  "json_xhr": [
+   {
+    "host": "sourcepoint.theguardian.com",
+    "path": "/wrapper/v2/meta-data",
+    "bytes": 253,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "sourcepoint.theguardian.com",
+    "path": "/wrapper/v2/messages",
+    "bytes": 113027,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "sourcepoint.theguardian.com",
+    "path": "/wrapper/v2/pv-data",
+    "bytes": 194,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "sourcepoint.theguardian.com",
+    "path": "/consent/tcfv2/vendor-list/categories",
+    "bytes": 1460,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "sourcepoint.theguardian.com",
+    "path": "/consent/tcfv2/vendor-list/categories",
+    "bytes": 1460,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 5,
+  "endpoint": {
+   "url": "https://sourcepoint.theguardian.com/wrapper/v2/messages?hasCsp=true&env=prod&body=%7B%22accountId%22%3A1257%2C%22campaignEnv%22%3A%22prod%22%2C%22campaigns%22%3A%7B%22gdpr%22%3A%7B%22consentStatus%22%3A%7B%7D%2C%22targetingParams%22%3A%7B%22framework%22%3A%22tcfv2%22%2C%22excludePage%22%3Afalse%2C%2",
+   "bytes": 113027,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.theguardian.com/international",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.56,
+   "replay_json": true
+  },
+  "text_ratio": 0.93,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)",
+  "note": "blocked flag was a false positive (the word 'captcha' inside a config blob)"
+ },
+ {
+  "category": "news",
+  "url": "https://www.reuters.com/",
+  "domain": "www.reuters.com",
+  "result": "skipped (robots.txt)"
+ },
+ {
+  "category": "news",
+  "url": "https://www.nytimes.com/",
+  "domain": "www.nytimes.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 20.07,
+  "title": "The New York Times - Breaking News, US News, World News and Videos",
+  "rendered_chars": 12250,
+  "blocked_browser": false,
+  "t_http_s": 1.55,
+  "http_status": 200,
+  "html_bytes": 1374362,
+  "raw_chars": 7029,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 2,
+   "ld_json_bytes": 9409,
+   "json_script_count": 34,
+   "json_script_bytes": 64402,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.506,
+  "json_xhr_count": 17,
+  "json_xhr_bytes": 3551929,
+  "json_xhr": [
+   {
+    "host": "als-svc.nytimes.com",
+    "path": "/als",
+    "bytes": 2940,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "purr.nytimes.com",
+    "path": "/v2/tcf",
+    "bytes": 51,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "als-svc.nytimes.com",
+    "path": "/als",
+    "bytes": 2940,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.nytimes.com",
+    "path": "/fides/api/v1/privacy-experience",
+    "bytes": 97274,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.nytimes.com",
+    "path": "/api/market",
+    "bytes": 2220,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "static01.nytimes.com",
+    "path": "/statsig/config/$client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS.json",
+    "bytes": 267861,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "static01.nytimes.com",
+    "path": "/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json",
+    "bytes": 118132,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "a.nytimes.com",
+    "path": "/svc/nyt/v2/data-layer",
+    "bytes": 40,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "a.nytimes.com",
+    "path": "/svc/nyt/data-layer",
+    "bytes": 628,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "samizdat-graphql.nytimes.com",
+    "path": "/graphql/v2",
+    "bytes": 727774,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.nytimes.com",
+    "path": "/svc/onsite-messaging/query",
+    "bytes": 143645,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "samizdat-graphql.nytimes.com",
+    "path": "/graphql/v2",
+    "bytes": 88661,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.nytimes.com",
+    "path": "/fides/api/v1/privacy-experience",
+    "bytes": 725878,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cs.media.net",
+    "path": "/cst",
+    "bytes": 68,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "samizdat-graphql.nytimes.com",
+    "path": "/graphql/v2",
+    "bytes": 788798,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "samizdat-graphql.nytimes.com",
+    "path": "/graphql/v2",
+    "bytes": 279116,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "samizdat-graphql.nytimes.com",
+    "path": "/graphql/v2",
+    "bytes": 305903,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 16,
+  "endpoint": {
+   "url": "https://samizdat-graphql.nytimes.com/graphql/v2?operationName=LegacyPersonalizedPackagesQuery&variables=%7B%22ids%22%3A%5B%22nyt%3A%2F%2Fprogrammingnode%2F1cd56b05-1233-5a0b-8790-21904ccec385%22%2C%22nyt%3A%2F%2Fprogrammingnode%2F8d50cc79-d57b-5218-9103-ba22a1eb4a88%22%2C%22nyt%3A%2F%2Fprogrammingno",
+   "bytes": 788798,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.nytimes.com/",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "x-statsig-home-curator-assignments": "%7B%22gates%22:%7B%22home_non_tristate_0925%22:false%7D%2C%22layers%22:%7B%7D%2C%22configs%22:%7B%7D%7D",
+    "nyt-app-version": "0.0.5",
+    "sec-ch-ua-mobile": "?0",
+    "nyt-token": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs+/oUCTBmD/cLdmcecrnBMHiU/pxQCn2DDyaPKUOXxi4p0uUSZQzsuq1pJ1m5z1i0YGPd1U1OeGHAChWtqoxC7bFMCXcwnE1oyui9G1uobgpm1GdhtwkR7ta7akVTcsF8zxiXx7DNXIPd2nIJFH83rmkZueKrC4JVaNzjvD+Z03piLn5bHWU6+w+rA+kyJtGgZNTXKyPh6EC6o5N+rknNMG5+CdTq35p8f99WjFawSvYgP9V64kgckbTbtdJ6YhVP58TnuYgr12urtwnIqWP9KSJ1e5vmgf3tunMqWNm6+AnsqNj8mCLdCuc5cEB74CwUeQcP2HQQmbCddBy2y0mEwIDAQAB",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "content-type": "application/json",
+    "nyt-app-type": "project-vi"
+   },
+   "replay_status": 200,
+   "replay_s": 2.2,
+   "replay_json": true
+  },
+  "text_ratio": 1.74,
+  "js_dependent": true,
+  "result": "data in inline JSON",
+  "auto_result": "data in inline JSON",
+  "note": "coverage 0.51, the browser got personalized packages over GraphQL, the plain fetch carries 62 KB of JSON scripts plus 9 KB ld+json"
+ },
+ {
+  "category": "community",
+  "url": "https://github.com/trending",
+  "domain": "github.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 16.46,
+  "title": "Trending repositories on GitHub today \u00b7 GitHub",
+  "rendered_chars": 3474,
+  "blocked_browser": false,
+  "t_http_s": 2.05,
+  "http_status": 200,
+  "html_bytes": 632351,
+  "raw_chars": 14776,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 3,
+   "json_script_bytes": 8381,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.94,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.24,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "community",
+  "url": "https://stackoverflow.com/questions",
+  "domain": "stackoverflow.com",
+  "browser_status": 403,
+  "t_browser_s": 3.53,
+  "title": "Just a moment...",
+  "rendered_chars": 0,
+  "blocked_browser": true,
+  "t_http_s": 0.54,
+  "http_status": 403,
+  "html_bytes": 5862,
+  "raw_chars": 16,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": null,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "community",
+  "url": "https://dev.to/",
+  "domain": "dev.to",
+  "browser_status": 200,
+  "t_browser_s": 10.46,
+  "title": "DEV Community",
+  "rendered_chars": 6812,
+  "blocked_browser": false,
+  "t_http_s": 1.35,
+  "http_status": 200,
+  "html_bytes": 240409,
+  "raw_chars": 8063,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.924,
+  "json_xhr_count": 3,
+  "json_xhr_bytes": 372,
+  "json_xhr": [
+   {
+    "host": "dev.to",
+    "path": "/async_info/base_data",
+    "bytes": 144,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "dev.to",
+    "path": "/ahoy/visits",
+    "bytes": 211,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "dev.to",
+    "path": "/bb_tabulations",
+    "bytes": 17,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 3,
+  "text_ratio": 0.84,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "community",
+  "url": "https://www.producthunt.com/",
+  "domain": "www.producthunt.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 12.64,
+  "title": "Just a moment...",
+  "rendered_chars": 265,
+  "blocked_browser": true,
+  "t_http_s": 0.68,
+  "http_status": 403,
+  "html_bytes": 5837,
+  "raw_chars": 16,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "community",
+  "url": "https://pypi.org/project/requests/",
+  "domain": "pypi.org",
+  "browser_status": 200,
+  "t_browser_s": 9.19,
+  "title": "requests \u00b7 PyPI",
+  "rendered_chars": 4047,
+  "blocked_browser": false,
+  "t_http_s": 0.78,
+  "http_status": 200,
+  "html_bytes": 246270,
+  "raw_chars": 12787,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.918,
+  "json_xhr_count": 3,
+  "json_xhr_bytes": 11339,
+  "json_xhr": [
+   {
+    "host": "2p66nmmycsj3.statuspage.io",
+    "path": "/api/v2/status.json",
+    "bytes": 227,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.github.com",
+    "path": "/search/issues",
+    "bytes": 4436,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.github.com",
+    "path": "/repos/psf/requests",
+    "bytes": 6676,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.32,
+  "js_dependent": false,
+  "result": "server-rendered HTML"
+ },
+ {
+  "category": "community",
+  "url": "https://www.npmjs.com/package/express",
+  "domain": "www.npmjs.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 12.36,
+  "title": "Just a moment...",
+  "rendered_chars": 259,
+  "blocked_browser": true,
+  "t_http_s": 1.06,
+  "http_status": 403,
+  "html_bytes": 5918,
+  "raw_chars": 16,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "community",
+  "url": "https://crates.io/crates/serde",
+  "domain": "crates.io",
+  "browser_status": 200,
+  "t_browser_s": 7.87,
+  "title": "serde - crates.io: Rust Package Registry",
+  "rendered_chars": 2747,
+  "blocked_browser": false,
+  "t_http_s": 0.9,
+  "http_status": 404,
+  "html_bytes": 0,
+  "raw_chars": 0,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 7,
+  "json_xhr_bytes": 77322,
+  "json_xhr": [
+   {
+    "host": "crates.io",
+    "path": "/api/v1/crates/serde",
+    "bytes": 3679,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "crates.io",
+    "path": "/api/v1/site_metadata",
+    "bytes": 167,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "crates.io",
+    "path": "/api/v1/crates/serde/owners",
+    "bytes": 383,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "crates.io",
+    "path": "/api/v1/crates/serde/downloads",
+    "bytes": 35541,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "rust-lang.github.io",
+    "path": "/std-replacement-data/all.json",
+    "bytes": 8879,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "play.rust-lang.org",
+    "path": "/meta/crates",
+    "bytes": 28634,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "docs.rs",
+    "path": "/crate/serde/1.0.229/status.json",
+    "bytes": 39,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 4,
+  "endpoint": {
+   "url": "https://crates.io/api/v1/crates/serde/downloads?include=versions",
+   "bytes": 35541,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://crates.io/crates/serde",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 1.04,
+   "replay_json": true
+  },
+  "text_ratio": null,
+  "js_dependent": true,
+  "result": "open JSON endpoint"
+ },
+ {
+  "category": "community",
+  "url": "https://hub.docker.com/_/python",
+  "domain": "hub.docker.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 24.58,
+  "title": "python - Official Image | Docker Hub",
+  "rendered_chars": 12074,
+  "blocked_browser": false,
+  "t_http_s": 2.39,
+  "http_status": 200,
+  "html_bytes": 639182,
+  "raw_chars": 13276,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": "__reactRouterContext",
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.959,
+  "json_xhr_count": 14,
+  "json_xhr_bytes": 281656,
+  "json_xhr": [
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/65425fb0-7b36-4317-9f10-7b3e08039af0/65425fb0-7b36-4317-9f10-7b3e08039a",
+    "bytes": 4328,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "sessions-bugsnag.docker.com",
+    "path": "/",
+    "bytes": 21,
+    "status": 202,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "hub.docker.com",
+    "path": "/__manifest",
+    "bytes": 59208,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "hub.docker.com",
+    "path": "/v2/feature-flags/proxy",
+    "bytes": 39820,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "siteintercept.qualtrics.com",
+    "path": "/WRSiteInterceptEngine/Targeting.php",
+    "bytes": 6347,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "siteintercept.qualtrics.com",
+    "path": "/WRSiteInterceptEngine/Asset.php",
+    "bytes": 2068,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "siteintercept.qualtrics.com",
+    "path": "/WRSiteInterceptEngine/Asset.php",
+    "bytes": 833,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/65425fb0-7b36-4317-9f10-7b3e08039af0/3be8fb06-ee81-4d6a-980a-b902e334d7",
+    "bytes": 86248,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/202306.2.0/assets/otFlat.json",
+    "bytes": 13186,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/202306.2.0/assets/v2/otPcCenter.json",
+    "bytes": 62243,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.segment.com",
+    "path": "/v1/projects/PkiQ99OVaGVevM33khgOK18hXwwFSoPT/settings",
+    "bytes": 6080,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "js.zi-scripts.com",
+    "path": "/unified/v1/master/getSubscriptions",
+    "bytes": 513,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "epsilon.6sense.com",
+    "path": "/v3/company/details",
+    "bytes": 740,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.segment.io",
+    "path": "/v1/p",
+    "bytes": 21,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 3,
+  "endpoint": {
+   "url": "https://hub.docker.com/__manifest?paths=%2F%2C%2F_%2Fpython%2C%2F_%2Fpython%2Ftags%2C%2Fsearch&version=dc4c949f",
+   "bytes": 59208,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://hub.docker.com/_/python",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.74,
+   "replay_json": true
+  },
+  "text_ratio": 0.91,
+  "js_dependent": false,
+  "result": "server-rendered HTML (+ inline JSON)"
+ },
+ {
+  "category": "data",
+  "url": "https://coinmarketcap.com/",
+  "domain": "coinmarketcap.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 16.02,
+  "title": "Cryptocurrency Prices, Charts And Market Capitalizations | CoinMarketCap",
+  "rendered_chars": 5284,
+  "blocked_browser": false,
+  "t_http_s": 1.82,
+  "http_status": 200,
+  "html_bytes": 887596,
+  "raw_chars": 14807,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 555115,
+   "next_flight_chunks": 0,
+   "ld_json_count": 2,
+   "ld_json_bytes": 343,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.311,
+  "json_xhr_count": 35,
+  "json_xhr_bytes": 6196301,
+  "json_xhr": [
+   {
+    "host": "3f0fb9bcf568.edge.sdk.awswaf.com",
+    "path": "/3f0fb9bcf568/1d2f2dc6120c/mp_verify",
+    "bytes": 372,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "o230231.ingest.sentry.io",
+    "path": "/api/1388566/envelope/",
+    "bytes": 2,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "coinmarketcap.com",
+    "path": "/locales/en/agentic_trading_os.json",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "coinmarketcap.com",
+    "path": "/locales/en/sheet_CMC%20AI.json",
+    "bytes": 44170,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "coinmarketcap.com",
+    "path": "/locales/en/dexer-trade.json",
+    "bytes": 26015,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/data-api/v3/unified-trending/top-boost/listing",
+    "bytes": 2162,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/data-api/v3/homepage-bubble/info",
+    "bytes": 135,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/data-api/v3/conference/homepage-bubble",
+    "bytes": 135,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/geo-info",
+    "bytes": 200,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/data-api/v3/captcha/type",
+    "bytes": 2281,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/data-api/v3/business/switch/get",
+    "bytes": 328,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "dapi.coinmarketcap.com",
+    "path": "/dex/v1/platform/list",
+    "bytes": 37839,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/content/v1/page-banners",
+    "bytes": 135,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/rights/schedule/boost-schedule.json",
+    "bytes": 564,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/018e37fb-7a80-717a-a1d2-ba0e159ee446/018e37fb-7a80-717a-a1d2-ba0e159ee4",
+    "bytes": 6542,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "3f0fb9bcf568.edge.sdk.awswaf.com",
+    "path": "/3f0fb9bcf568/1d2f2dc6120c/telemetry",
+    "bytes": 940,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "api.saasexch.com",
+    "path": "/bapi/themis/api/v2/strategy/query",
+    "bytes": 1256,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/chatbot/v3/top-news/feed",
+    "bytes": 610781,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/chatbot/v3/bot/list",
+    "bytes": 174,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/exchange/exchanges.json",
+    "bytes": 201101,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/content/v3/ad-banner/config",
+    "bytes": 187,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/content/v3/ad/conversion/top",
+    "bytes": 15281,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/content/v3/ad-banner/top",
+    "bytes": 3920,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "3f0fb9bcf568.edge.sdk.awswaf.com",
+    "path": "/3f0fb9bcf568/1d2f2dc6120c/telemetry",
+    "bytes": 940,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/rights/schedule/boost-schedule.json",
+    "bytes": 564,
+    "status": 200,
+    "method": "HEAD",
+    "same_site": true
+   },
+   {
+    "host": "api.coinmarketcap.com",
+    "path": "/chatbot/v3/bot/list",
+    "bytes": 632,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/exchange/exchanges.json",
+    "bytes": 0,
+    "status": 200,
+    "method": "HEAD",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/rwa/search.json",
+    "bytes": 914938,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/rwa/search.json",
+    "bytes": 0,
+    "status": 200,
+    "method": "HEAD",
+    "same_site": true
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/018e37fb-7a80-717a-a1d2-ba0e159ee446/019ca231-9ebb-70b9-8404-ca8f3acd6a",
+    "bytes": 175354,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/scripttemplates/202601.2.0/assets/otFlat.json",
+    "bytes": 15326,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.web3modal.org",
+    "path": "/appkit/v1/config",
+    "bytes": 595,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.web3modal.org",
+    "path": "/appkit/v1/project-limits",
+    "bytes": 77,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/crypto/web-search.json",
+    "bytes": 4133353,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "s3.coinmarketcap.com",
+    "path": "/generated/core/crypto/web-search.json",
+    "bytes": 0,
+    "status": 200,
+    "method": "HEAD",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 25,
+  "endpoint": {
+   "url": "https://s3.coinmarketcap.com/generated/core/crypto/web-search.json",
+   "bytes": 4133353,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://coinmarketcap.com/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "application/json, text/plain, */*",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 3.28,
+   "replay_json": true
+  },
+  "text_ratio": 0.36,
+  "js_dependent": true,
+  "result": "data in inline JSON"
+ },
+ {
+  "category": "data",
+  "url": "https://www.coingecko.com/",
+  "domain": "www.coingecko.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 13.43,
+  "title": "Just a moment...",
+  "rendered_chars": 71,
+  "blocked_browser": true,
+  "t_http_s": 1.32,
+  "http_status": 403,
+  "html_bytes": 1451991,
+  "raw_chars": 106,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 1.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "data",
+  "url": "https://finance.yahoo.com/quote/AAPL/",
+  "domain": "finance.yahoo.com",
+  "browser_status": 200,
+  "t_browser_s": 7.69,
+  "title": "Your privacy choices",
+  "rendered_chars": 1206,
+  "blocked_browser": false,
+  "t_http_s": 1.45,
+  "http_status": 200,
+  "html_bytes": 1516740,
+  "raw_chars": 19881,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 44,
+   "json_script_bytes": 787810,
+   "state_var": null,
+   "js_literal_bytes": 8058
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "text_ratio": 0.06,
+  "js_dependent": true,
+  "result": "data in inline JSON",
+  "auto_result": "data in inline JSON",
+  "note": "the browser landed on a consent page, the plain fetch returned the quote page with 769 KB of JSON scripts"
+ },
+ {
+  "category": "data",
+  "url": "https://www.tradingview.com/markets/",
+  "domain": "www.tradingview.com",
+  "browser_status": 200,
+  "networkidle": "timeout",
+  "t_browser_s": 15.14,
+  "title": "Markets Today \u2014 Quotes, Charts, and Events \u2014 TradingView",
+  "rendered_chars": 18101,
+  "blocked_browser": false,
+  "t_http_s": 1.26,
+  "http_status": 200,
+  "html_bytes": 1182154,
+  "raw_chars": 13937,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 1,
+   "ld_json_bytes": 260,
+   "json_script_count": 1,
+   "json_script_bytes": 2123,
+   "state_var": null,
+   "js_literal_bytes": 17948
+  },
+  "coverage": 0.499,
+  "json_xhr_count": 14,
+  "json_xhr_bytes": 1225367,
+  "json_xhr": [
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 1342,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 2192,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/global/scan",
+    "bytes": 2164,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/global/scan",
+    "bytes": 2158,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "www.tradingview.com",
+    "path": "/check_language/",
+    "bytes": 63,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 1491,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 1371,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 1363,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/bonds/scan",
+    "bytes": 12368,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/america/scan",
+    "bytes": 1457,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/global/scan",
+    "bytes": 692,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "scanner.tradingview.com",
+    "path": "/global/scan",
+    "bytes": 2607,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "economic-calendar.tradingview.com",
+    "path": "/events",
+    "bytes": 1196097,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.tradingview.com",
+    "path": "/api/v1/offers/",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   }
+  ],
+  "json_xhr_same_site": 14,
+  "endpoint": {
+   "url": "https://economic-calendar.tradingview.com/events?from=2026-08-25T18%3A00%3A00.000Z&to=2026-09-24T20%3A00%3A00.000Z&countries=AR%2CAU%2CBR%2CCA%2CCN%2CFR%2CDE%2CIN%2CID%2CIT%2CJP%2CKR%2CMX%2CRU%2CSA%2CZA%2CTR%2CGB%2CUS%2CEU",
+   "bytes": 1196097,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.tradingview.com/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "application/json",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 403,
+   "replay_s": 0.81,
+   "replay_json": false,
+   "bare_status": 403,
+   "origin_status": 200,
+   "origin_bytes": 1196097
+  },
+  "text_ratio": 1.3,
+  "js_dependent": true,
+  "result": "endpoint needs headers",
+  "auto_result": "data in inline JSON",
+  "note": "economic-calendar endpoint answers 403 without and 200 with an Origin header (1168 KB JSON)"
+ },
+ {
+  "category": "data",
+  "url": "https://weather.com/weather/today/l/USNY0996:1:US",
+  "domain": "weather.com",
+  "browser_status": 200,
+  "t_browser_s": 12.87,
+  "title": "Weather Forecast and Conditions for New York, Jay, Florida - The Weather Channel | Weather.com",
+  "rendered_chars": 3252,
+  "blocked_browser": false,
+  "t_http_s": 0.95,
+  "http_status": 200,
+  "html_bytes": 429033,
+  "raw_chars": 1095,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 90,
+   "ld_json_count": 2,
+   "ld_json_bytes": 2000,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.137,
+  "json_xhr_count": 35,
+  "json_xhr_bytes": 313643,
+  "json_xhr": [
+   {
+    "host": "cdn.privacy-mgmt.com",
+    "path": "/wrapper/v2/meta-data",
+    "bytes": 254,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/payload/v1/media/video-nav/weather-com-web/en-US",
+    "bytes": 82,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/payload/v1/media/query/69175b02ea24c7c105fbb4fc",
+    "bytes": 17945,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/location/canonical",
+    "bytes": 706,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/payload/v1/media/query/69175db0b57c31c85ec6844f",
+    "bytes": 5407,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/payload/v1/media/content-banners",
+    "bytes": 2,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "cdn.privacy-mgmt.com",
+    "path": "/wrapper/v2/messages",
+    "bytes": 86868,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/conditions/historical/hourly/1day",
+    "bytes": 6979,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/location/point",
+    "bytes": 1034,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/TileServer/series/productSet/dynamicmaps",
+    "bytes": 96880,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/daily/7day",
+    "bytes": 8126,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/daily/3day",
+    "bytes": 4603,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/daily/3day",
+    "bytes": 4603,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v2/tropical/currentposition",
+    "bytes": 10356,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/globalAirQuality/forecast/hourly/12hour",
+    "bytes": 7901,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/observations/current",
+    "bytes": 1215,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v1/geocode/30.838/-87.201/forecast/wwir.json",
+    "bytes": 756,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/hourly/2day",
+    "bytes": 9668,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/fifteenminute",
+    "bytes": 3421,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/insights",
+    "bytes": 652,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/hourly/2day",
+    "bytes": 9668,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/wx/forecast/hourly/2day",
+    "bytes": 9668,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "api.weather.com",
+    "path": "/v3/insights",
+    "bytes": 697,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.stay22.com",
+    "path": "/ext/partner/settings",
+    "bytes": 2319,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "weather.com",
+    "path": "/api/payload/v1/media/content-syndication-carousel",
+    "bytes": 11728,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "mparticle.weather.com",
+    "path": "/identity/v1/identify",
+    "bytes": 223,
+    "status": 200,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "api.lab.amplitude.com",
+    "path": "/sdk/v2/vardata",
+    "bytes": 642,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "mparticle.weather.com",
+    "path": "/webevents/v3/JS/us2-fb061d169ced8343850163112c402d41/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "mparticle.weather.com",
+    "path": "/webevents/v3/JS/us2-fb061d169ced8343850163112c402d41/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "cdn.privacy-mgmt.com",
+    "path": "/consent/tcfv2/vendor-list/categories",
+    "bytes": 5200,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.privacy-mgmt.com",
+    "path": "/consent/tcfv2/vendor-list/categories",
+    "bytes": 5200,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "mparticle.weather.com",
+    "path": "/webevents/v3/JS/us2-fb061d169ced8343850163112c402d41/events",
+    "bytes": 42,
+    "status": 202,
+    "method": "POST",
+    "same_site": true
+   },
+   {
+    "host": "beyondgoodness.com",
+    "path": "/hnjzppya/d1h_4wsrfw9ae43o5",
+    "bytes": 303,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "beyondgoodness.com",
+    "path": "/hnjzppya/d1h_4wsrfw9ae43o5",
+    "bytes": 212,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "bam.nr-data.net",
+    "path": "/1/NRBR-dec0e3728cba165f80c",
+    "bytes": 199,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 26,
+  "endpoint": {
+   "url": "https://api.weather.com/v3/TileServer/series/productSet/dynamicmaps?apiKey=71f92ea9dd2f4790b92ea9dd2f779061",
+   "bytes": 96880,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://weather.com/",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.97,
+   "replay_json": true
+  },
+  "text_ratio": 2.97,
+  "js_dependent": true,
+  "result": "data in inline JSON",
+  "auto_result": "data in inline JSON",
+  "note": "90 Next.js flight chunks in the HTML, plus an open api.weather.com endpoint with the API key in the URL"
+ },
+ {
+  "category": "data",
+  "url": "https://www.imdb.com/chart/top/",
+  "domain": "www.imdb.com",
+  "result": "skipped (robots.txt)"
+ },
+ {
+  "category": "listings",
+  "url": "https://www.indeed.com/jobs?q=python",
+  "domain": "www.indeed.com",
+  "browser_status": 403,
+  "t_browser_s": 3.19,
+  "title": "Blocked - Indeed.com",
+  "rendered_chars": 404,
+  "blocked_browser": true,
+  "t_http_s": 0.54,
+  "http_status": 403,
+  "html_bytes": 25742,
+  "raw_chars": 20,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 0,
+  "json_xhr_bytes": 0,
+  "json_xhr": [],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "listings",
+  "url": "https://www.glassdoor.com/Job/python-jobs-SRCH_KO0,6.htm",
+  "domain": "www.glassdoor.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 12.22,
+  "title": "Just a moment...",
+  "rendered_chars": 854,
+  "blocked_browser": true,
+  "t_http_s": 0.82,
+  "http_status": 403,
+  "html_bytes": 241174,
+  "raw_chars": 3906,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.524,
+  "json_xhr_count": 2,
+  "json_xhr_bytes": 126984,
+  "json_xhr": [
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/73ff3b38-2190-4ef0-9fae-b35694c51123/73ff3b38-2190-4ef0-9fae-b35694c511",
+    "bytes": 4680,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   },
+   {
+    "host": "cdn.cookielaw.org",
+    "path": "/consent/73ff3b38-2190-4ef0-9fae-b35694c51123/018eaa4f-9e18-7ec8-9767-89220d5fb8",
+    "bytes": 122304,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ },
+ {
+  "category": "listings",
+  "url": "https://remoteok.com/",
+  "domain": "remoteok.com",
+  "browser_status": 200,
+  "t_browser_s": 8.74,
+  "title": "Remote Jobs in Programming, Design, Sales and more #OpenSalaries",
+  "rendered_chars": 7379,
+  "blocked_browser": false,
+  "t_http_s": 0.7,
+  "http_status": 200,
+  "html_bytes": 59281,
+  "raw_chars": 5621,
+  "blocked_http": false,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 2,
+   "ld_json_bytes": 576,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 4418
+  },
+  "coverage": 0.149,
+  "json_xhr_count": 2,
+  "json_xhr_bytes": 9832,
+  "json_xhr": [
+   {
+    "host": "remoteok.com",
+    "path": "/assets/all-tags.json",
+    "bytes": 8426,
+    "status": 200,
+    "method": "GET",
+    "same_site": true
+   },
+   {
+    "host": "www.chatbase.co",
+    "path": "/api/get-chatbot-styles/ZQo7GEuQc49D-cLTpoB5T",
+    "bytes": 1406,
+    "status": 200,
+    "method": "GET",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 1,
+  "endpoint": {
+   "url": "https://remoteok.com/assets/all-tags.json?1787616004",
+   "bytes": 8426,
+   "has_cookie": false,
+   "has_auth": false,
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://remoteok.com/",
+    "x-requested-with": "XMLHttpRequest",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+    "sec-ch-ua-mobile": "?0"
+   },
+   "replay_status": 200,
+   "replay_s": 0.69,
+   "replay_json": true
+  },
+  "text_ratio": 1.31,
+  "js_dependent": true,
+  "result": "open JSON endpoint",
+  "auto_result": "data in inline JSON",
+  "note": "job list rendered client-side, public /api feed returns 100 items"
+ },
+ {
+  "category": "listings",
+  "url": "https://www.zillow.com/homes/for_sale/",
+  "domain": "www.zillow.com",
+  "browser_status": 403,
+  "networkidle": "timeout",
+  "t_browser_s": 12.38,
+  "title": "Access to this page has been denied",
+  "rendered_chars": 106,
+  "blocked_browser": true,
+  "t_http_s": 0.73,
+  "http_status": 403,
+  "html_bytes": 5816,
+  "raw_chars": 35,
+  "blocked_http": true,
+  "inline": {
+   "next_data_bytes": 0,
+   "next_flight_chunks": 0,
+   "ld_json_count": 0,
+   "ld_json_bytes": 0,
+   "json_script_count": 0,
+   "json_script_bytes": 0,
+   "state_var": null,
+   "js_literal_bytes": 0
+  },
+  "coverage": 0.0,
+  "json_xhr_count": 2,
+  "json_xhr_bytes": 3968,
+  "json_xhr": [
+   {
+    "host": "collector-pxhyx10rg3.px-cloud.net",
+    "path": "/assets/js/bundle",
+    "bytes": 2660,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   },
+   {
+    "host": "collector-pxhyx10rg3.px-cloud.net",
+    "path": "/assets/js/bundle",
+    "bytes": 1308,
+    "status": 200,
+    "method": "POST",
+    "same_site": false
+   }
+  ],
+  "json_xhr_same_site": 0,
+  "result": "blocked (both)"
+ }
+]
