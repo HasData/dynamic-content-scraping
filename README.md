@@ -2,7 +2,7 @@
 
 ![HasData, the web scraping API one example calls](banner.png)
 
-Ten Python examples for pages that build their content with JavaScript, ordered the way the decision actually goes, find the data before you reach for a browser. They follow [our dynamic content scraping guide](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python), and the study behind its advice is included.
+Ten Python examples for pages that build their content with JavaScript, ordered the way the decision actually goes, find the data before you reach for a browser. They follow [our dynamic content scraping guide](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme), and the study behind its advice is included.
 
 ## Table of Contents
 
@@ -46,9 +46,9 @@ The curves come straight from `study/results/timing.json`.
 
 ## Disclaimer
 
-The examples and studies fetch publicly available pages, and the survey respects robots.txt, which is why four of its pages went unmeasured. Whether and how such collection is appropriate depends on jurisdiction, the site, and the use, and nothing in this repository is legal advice. [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal) covers how we think about the question.
+The examples and studies fetch publicly available pages, and the survey respects robots.txt, which is why four of its pages went unmeasured. Whether and how such collection is appropriate depends on jurisdiction, the site, and the use, and nothing in this repository is legal advice. [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme) covers how we think about the question.
 
 ## More Resources
 
-- [How to Scrape Dynamic Content in Python](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python), the guide these examples follow
-- [Web Scraping Using Selenium Python](https://hasdata.com/blog/web-scraping-using-selenium-python), when the browser route is the right one
+- [How to Scrape Dynamic Content in Python](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme), the guide these examples follow
+- [Web Scraping Using Selenium Python](https://hasdata.com/blog/web-scraping-using-selenium-python?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme), when the browser route is the right one
