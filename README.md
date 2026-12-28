@@ -1,5 +1,9 @@
 # Dynamic Content Scraping Examples (Python)
 
+To get pages without running browsers and proxies yourself, use the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=dynamic-content-scraping) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=dynamic-content-scraping) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=dynamic-content-scraping)
+
 ![HasData, the web scraping API one example calls](banner.png)
 
 Ten Python examples for pages that build their content with JavaScript, ordered the way the decision actually goes, find the data before you reach for a browser. They follow [our dynamic content scraping guide](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme), and the study behind its advice is included.
