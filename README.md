@@ -4,6 +4,10 @@
 
 Ten Python examples for pages that build their content with JavaScript, ordered the way the decision actually goes, find the data before you reach for a browser. They follow [our dynamic content scraping guide](https://hasdata.com/blog/how-to-scrape-dynamic-content-in-python?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme), and the study behind its advice is included.
 
+`ex09_hasdata_api.py` asks the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme-link) to wait for `.quote` and gets the rendered HTML back, with no local browser.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme-link) · [API documentation](https://docs.hasdata.com/apis/web-scraping-api/features/wait-for?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-dynamic-content-in-python&utm_content=dynamic-content-scraping-readme-link)
+
 ## Table of Contents
 
 - [Requirements](#requirements)
