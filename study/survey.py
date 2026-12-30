@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 
-OUT = pathlib.Path(__file__).with_name("results/survey.json")
+OUT = pathlib.Path(__file__).parent / "results" / "survey.json"
 SITES = [
     ("practice", "https://quotes.toscrape.com/js/"),
     ("practice", "https://quotes.toscrape.com/scroll"),

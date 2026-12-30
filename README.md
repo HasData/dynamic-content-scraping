@@ -26,6 +26,8 @@ pip install requests beautifulsoup4 lxml playwright selenium
 playwright install chromium
 ```
 
+The scripts in `study/` also need `psutil` and drive Google Chrome (`channel="chrome"`), so add `pip install psutil` and `playwright install chrome` before running them.
+
 `ex09` reads the API key from the `HASDATA_API_KEY` environment variable, the rest need no account anywhere.
 
 ## The Examples
@@ -38,7 +40,7 @@ playwright install chromium
 
 ![Stacked bar chart of 51 surveyed pages by category, showing server-rendered HTML, inline JSON, open endpoints, one endpoint that needs headers, blocked pages, and pages skipped for robots.txt](charts/which-path-survey.png)
 
-Every bar's rows are in `study/results/survey_final.json` with the per-page evidence.
+Every bar's rows are in `study/results/survey_final.json` with the per-page evidence. The script itself writes `study/results/survey.json`, and `survey_final.json` is that file after a manual pass over the borderline pages, where `auto_result` keeps the script's verdict and `note` says why it changed.
 
 ## The Timing Study
 

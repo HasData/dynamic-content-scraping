@@ -13,7 +13,7 @@ import requests, psutil
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-OUT = pathlib.Path(__file__).with_name("results/timing.json")
+OUT = pathlib.Path(__file__).parent / "results" / "timing.json"
 PAGES = 10
 RUNS = 3
 S = requests.Session()
